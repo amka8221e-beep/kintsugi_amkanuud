@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KINTSUGI</title>
+  <link rel="stylesheet" href="/main/css/style.css"/>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html" aria-label="Kintsugi Home">KINTSUGI</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link is-active" href="./index.html">Home</a>
+        <a class="nav-link" href="./products.html">Shop</a>
+        <a class="nav-link" href="./index.html#about">About</a>
+        <a class="nav-link" href="./index.html#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-pill" role="group" aria-label="Language">
+          <button class="lang-btn is-on" type="button" data-lang="EN" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="MN" aria-pressed="false">MN</button>
+        </div>
+        <button class="icon-btn" type="button" aria-label="Theme">
+          <span class="moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / SLIDER -->
+    <section class="hero">
+      <div class="hero-slider" data-slider>
+        <div class="hero-slide is-active" data-slide style="--bg:url('../hero-1.jpg');">
+          <div class="hero-overlay" aria-hidden="true"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">Built to Endure</h1>
+            <p class="hero-subtitle">Refined through every challenge</p>
+            <div class="hero-cta">
+              <a class="btn btn-solid" href="./products.html">Shop Collection</a>
+              <a class="btn btn-outline" href="./index.html#featured">Explore More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide" data-slide style="--bg:url('../hero-2.jpg');">
+          <div class="hero-overlay" aria-hidden="true"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">Strength in Motion</h1>
+            <p class="hero-subtitle">Designed to adapt and grow</p>
+            <div class="hero-cta">
+              <a class="btn btn-solid" href="./products.html">Shop Collection</a>
+              <a class="btn btn-outline" href="./index.html#featured">Explore More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide" data-slide style="--bg:url('../hero-3.jpg');">
+          <div class="hero-overlay" aria-hidden="true"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">Precision Crafted</h1>
+            <p class="hero-subtitle">Performance wear, elevated</p>
+            <div class="hero-cta">
+              <a class="btn btn-solid" href="./products.html">Shop Collection</a>
+              <a class="btn btn-outline" href="./index.html#featured">Explore More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-dots" aria-label="Hero carousel pagination">
+          <button class="dot" type="button" data-dot="0" aria-label="Slide 1" aria-current="true"></button>
+          <button class="dot" type="button" data-dot="1" aria-label="Slide 2"></button>
+          <button class="dot" type="button" data-dot="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED COLLECTION -->
+    <section class="section" id="featured">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title">Featured Collection</h2>
+          <p class="section-subtitle">Precision-crafted performance wear</p>
+        </header>
+
+        <div class="grid products-grid" data-featured-grid></div>
+
+        <div class="section-cta">
+          <a class="btn btn-outline btn-outline-dark" href="./products.html">Shop Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP BY CATEGORY -->
+    <section class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title">Shop by Category</h2>
+        </header>
+
+        <div class="grid category-grid">
+          <a class="category-card" href="./products.html?category=Tops" style="--bg:url('../cat-tops.jpg');">
+            <span class="category-overlay" aria-hidden="true"></span>
+            <span class="category-label">Tops</span>
+          </a>
+          <a class="category-card" href="./products.html?category=Bottoms" style="--bg:url('../cat-bottoms.jpg');">
+            <span class="category-overlay" aria-hidden="true"></span>
+            <span class="category-label">Bottoms</span>
+          </a>
+          <a class="category-card" href="./products.html?category=Outerwear" style="--bg:url('../cat-outerwear.jpg');">
+            <span class="category-overlay" aria-hidden="true"></span>
+            <span class="category-label">Outerwear</span>
+          </a>
+          <a class="category-card" href="./products.html?category=Accessories" style="--bg:url('../cat-accessories.jpg');">
+            <span class="category-overlay" aria-hidden="true"></span>
+            <span class="category-label">Accessories</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINTSUGI PHILOSOPHY -->
+    <section class="section philosophy">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title">The Kintsugi Philosophy</h2>
+          <p class="philosophy-text">
+            Inspired by the Japanese art of repairing broken pottery with gold, our approach celebrates resilience and
+            imperfection. Each piece is designed to withstand, adapt, and emerge stronger through every challenge.
+          </p>
+        </header>
+
+        <div class="section-cta">
+          <a class="btn btn-solid btn-solid-dark" href="./index.html#about">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT (OUR STORY) -->
+    <section class="about-hero" id="about" aria-label="Our Story">
+      <div class="about-hero-bg" style="--bg:url('../about-hero.jpg');"></div>
+      <div class="about-hero-overlay" aria-hidden="true"></div>
+      <div class="about-hero-content">
+        <h2 class="about-hero-title">Our Story</h2>
+        <p class="about-hero-subtitle">Embracing imperfection, celebrating resilience</p>
+      </div>
+    </section>
+
+    <section class="section about-body">
+      <div class="container about-text">
+        <h3 class="about-h">The Kintsugi Art</h3>
+        <p class="about-p">
+          Kintsugi is the Japanese art of repairing broken pottery with gold, silver, or platinum. This centuries-old
+          practice treats breakage and repair as part of the object's history, rather than something to disguise.
+        </p>
+        <p class="about-p">
+          The repaired object is considered more beautiful for having been broken, embodying the philosophy that there is
+          beauty in imperfection and strength in resilience.
+        </p>
+
+        <hr class="divider" />
+
+        <h3 class="about-h">Our Philosophy</h3>
+        <p class="about-p">
+          We bring this philosophy to performance wear. Every piece in our collection is designed to withstand, adapt,
+          and emerge stronger through every challenge. Our garments feature subtle gold accents—not as decoration, but as
+          a reminder of the strength found in resilience.
+        </p>
+        <p class="about-p">
+          We believe that true performance isn't about perfection—it's about the ability to endure, repair, and continue
+          forward with renewed strength.
+        </p>
+
+        <h3 class="values-title">Our Values</h3>
+
+        <div class="values-grid">
+          <div class="value">
+            <h4 class="value-title">Resilience</h4>
+            <p class="value-text">
+              Built to withstand the demands of your journey, designed to adapt and grow stronger with time.
+            </p>
+          </div>
+          <div class="value">
+            <h4 class="value-title">Precision</h4>
+            <p class="value-text">
+              Every detail matters. From fabric selection to gold accent placement, we pursue excellence without compromise.
+            </p>
+          </div>
+          <div class="value">
+            <h4 class="value-title">Authenticity</h4>
+            <p class="value-text">
+              We celebrate real stories, real journeys, and the beauty found in genuine effort and perseverance.
+            </p>
+          </div>
+        </div>
+
+        <div class="craft">
+          <div class="craft-img" aria-hidden="true">
+            <img src="./craft.jpg" alt="" />
+          </div>
+          <div class="craft-copy">
+            <h3 class="craft-title">Craftsmanship</h3>
+            <p class="craft-p">
+              Each Kintsugi piece is crafted with meticulous attention to detail. We use premium performance fabrics
+              engineered for durability, comfort, and function.
+            </p>
+            <p class="craft-p">
+              Our signature gold accents are hand-placed, serving as both aesthetic elements and symbolic reminders of the
+              strength found in resilience. Every seam, every detail is considered.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-label="Contact">
+      <div class="container">
+        <header class="section-head contact-head">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">We'd love to hear from you</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="contact-form" action="#" method="post">
+            <div class="field">
+              <label class="label" for="name">Name</label>
+              <input class="input" id="name" name="name" type="text" placeholder="John Doe" />
+            </div>
+
+            <div class="field">
+              <label class="label" for="email">Email</label>
+              <input class="input" id="email" name="email" type="email" placeholder="john@example.com" />
+            </div>
+
+            <div class="field">
+              <label class="label" for="message">Message</label>
+              <textarea class="textarea" id="message" name="message" placeholder="Your message..."></textarea>
+            </div>
+
+            <button class="btn btn-solid btn-solid-dark btn-wide" type="submit">Send Message</button>
+          </form>
+
+          <aside class="contact-aside">
+            <h3 class="contact-aside-title">Get in Touch</h3>
+            <p class="contact-aside-text">
+              Whether you have a question about our products, need assistance with an order, or just want to share your
+              feedback, we're here to help.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-ico" aria-hidden="true">✉</div>
+                <div class="contact-meta">
+                  <div class="contact-k">Email</div>
+                  <div class="contact-v">buyanzaya@gmail.com</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-ico" aria-hidden="true">☎</div>
+                <div class="contact-meta">
+                  <div class="contact-k">Phone</div>
+                  <div class="contact-v">94836009</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-ico" aria-hidden="true">⌖</div>
+                <div class="contact-meta">
+                  <div class="contact-k">Location</div>
+                  <div class="contact-v">Mongolia Ulaanbaatar city</div>
+                </div>
+              </div>
+            </div>
+
+            <hr class="divider divider-soft" />
+
+            <div class="follow">
+              <div class="follow-title">Follow Us</div>
+              <div class="follow-links">
+                <a class="follow-link" href="./index.html#contact">Instagram</a>
+                <a class="follow-link" href="./index.html#contact">Twitter</a>
+                <a class="follow-link" href="./index.html#contact">Facebook</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">KINTSUGI</div>
+        <p class="footer-desc">
+          Strength through resilience.<br />
+          Performance wear that embraces imperfection.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Shop</div>
+        <a class="footer-link" href="./products.html">All</a>
+        <a class="footer-link" href="./products.html?category=Tops">Tops</a>
+        <a class="footer-link" href="./products.html?category=Bottoms">Bottoms</a>
+        <a class="footer-link" href="./products.html?category=Outerwear">Outerwear</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">About</div>
+        <a class="footer-link" href="./index.html#about">Our Story</a>
+        <a class="footer-link" href="./index.html#about">Philosophy</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Contact</div>
+        <a class="footer-link" href="./index.html#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-line" aria-hidden="true"></div>
+      <div class="footer-copy">© 2025 Kintsugi. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="/main/js/main.js"></script>
+</body>
+</html>

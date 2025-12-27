@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop — KINTSUGI</title>
+  <link rel="stylesheet" href="/main/css/style.css" />
+</head>
+<body data-page="products">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html" aria-label="Kintsugi Home">KINTSUGI</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link is-active" href="./products.html">Shop</a>
+        <a class="nav-link" href="./index.html#about">About</a>
+        <a class="nav-link" href="./index.html#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link" href="./cart.html" aria-label="Cart">
+          <span class="cart-text">Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+
+        <div class="lang-pill" role="group" aria-label="Language">
+          <button class="lang-btn is-on" type="button" data-lang="EN" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="MN" aria-pressed="false">MN</button>
+        </div>
+
+        <button class="icon-btn" type="button" aria-label="Theme">
+          <span class="moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shop-page">
+    <div class="container shop-top">
+      <h1 class="shop-title">Shop</h1>
+      <div class="shop-count" data-shop-count>12 products</div>
+    </div>
+
+    <div class="container shop-layout">
+      <aside class="filters" aria-label="Filters">
+        <div class="filter-block">
+          <div class="filter-title">Category</div>
+          <div class="filter-list" role="listbox" aria-label="Category">
+            <button class="filter-item is-selected" type="button" data-category="All">All</button>
+            <button class="filter-item" type="button" data-category="Tops">Tops</button>
+            <button class="filter-item" type="button" data-category="Bottoms">Bottoms</button>
+            <button class="filter-item" type="button" data-category="Outerwear">Outerwear</button>
+            <button class="filter-item" type="button" data-category="Accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div class="filter-block">
+          <div class="filter-title">Size</div>
+          <div class="size-grid" aria-label="Size">
+            <button class="size-pill is-selected" type="button" data-size="All">All</button>
+            <button class="size-pill" type="button" data-size="XS">XS</button>
+            <button class="size-pill" type="button" data-size="S">S</button>
+            <button class="size-pill" type="button" data-size="M">M</button>
+            <button class="size-pill" type="button" data-size="L">L</button>
+            <button class="size-pill" type="button" data-size="XL">XL</button>
+            <button class="size-pill" type="button" data-size="XXL">XXL</button>
+          </div>
+        </div>
+
+        <div class="filter-block">
+          <div class="filter-title">Price Range</div>
+          <div class="range-wrap">
+            <input class="range" type="range" min="0" max="200" value="200" step="1" data-price-range />
+            <div class="range-label">$0 - $<span data-price-max>200</span></div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="shop-grid-wrap" aria-label="Products">
+        <div class="grid shop-grid" data-shop-grid></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">KINTSUGI</div>
+        <p class="footer-desc">
+          Strength through resilience.<br />
+          Performance wear that embraces imperfection.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Shop</div>
+        <a class="footer-link" href="./products.html">All</a>
+        <a class="footer-link" href="./products.html?category=Tops">Tops</a>
+        <a class="footer-link" href="./products.html?category=Bottoms">Bottoms</a>
+        <a class="footer-link" href="./products.html?category=Outerwear">Outerwear</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">About</div>
+        <a class="footer-link" href="./index.html#about">Our Story</a>
+        <a class="footer-link" href="./index.html#about">Philosophy</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Contact</div>
+        <a class="footer-link" href="./index.html#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-line" aria-hidden="true"></div>
+      <div class="footer-copy">© 2025 Kintsugi. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="/main/js/main.js"></script>
+</body>
+</html>

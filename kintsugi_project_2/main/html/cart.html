@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — KINTSUGI</title>
+  <link rel="stylesheet" href="/main/css/style.css" />
+</head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html" aria-label="Kintsugi Home">KINTSUGI</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link" href="./products.html">Shop</a>
+        <a class="nav-link" href="./index.html#about">About</a>
+        <a class="nav-link" href="./index.html#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link is-active" href="./cart.html" aria-label="Cart">
+          <span class="cart-text">Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+
+        <div class="lang-pill" role="group" aria-label="Language">
+          <button class="lang-btn is-on" type="button" data-lang="EN" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="MN" aria-pressed="false">MN</button>
+        </div>
+
+        <button class="icon-btn" type="button" aria-label="Theme">
+          <span class="moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="cart-page">
+    <div class="container cart-wrap">
+      <h1 class="cart-title">Cart</h1>
+
+      <div class="cart-layout">
+        <section class="cart-items" aria-label="Cart items">
+          <div class="cart-head">
+            <div class="cart-h">Item</div>
+            <div class="cart-h">Price</div>
+            <div class="cart-h">Qty</div>
+            <div class="cart-h">Total</div>
+          </div>
+
+          <div class="cart-list" data-cart-list></div>
+
+          <div class="cart-empty" data-cart-empty hidden>
+            Your cart is empty.
+          </div>
+        </section>
+
+        <aside class="cart-summary" aria-label="Summary">
+          <div class="summary-title">Summary</div>
+
+          <div class="summary-row">
+            <span class="summary-k">Subtotal</span>
+            <span class="summary-v" data-cart-subtotal>$0</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-k">Shipping</span>
+            <span class="summary-v">$0</span>
+          </div>
+
+          <div class="summary-divider" aria-hidden="true"></div>
+
+          <div class="summary-row summary-total">
+            <span class="summary-k">Total</span>
+            <span class="summary-v" data-cart-total>$0</span>
+          </div>
+
+          <button class="btn btn-solid btn-solid-dark btn-wide" type="button" data-checkout>
+            Checkout
+          </button>
+
+          <a class="btn btn-outline btn-outline-dark btn-wide btn-wide-link" href="./products.html">
+            Continue Shopping
+          </a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">KINTSUGI</div>
+        <p class="footer-desc">
+          Strength through resilience.<br />
+          Performance wear that embraces imperfection.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Shop</div>
+        <a class="footer-link" href="./products.html">All</a>
+        <a class="footer-link" href="./products.html?category=Tops">Tops</a>
+        <a class="footer-link" href="./products.html?category=Bottoms">Bottoms</a>
+        <a class="footer-link" href="./products.html?category=Outerwear">Outerwear</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">About</div>
+        <a class="footer-link" href="./index.html#about">Our Story</a>
+        <a class="footer-link" href="./index.html#about">Philosophy</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Contact</div>
+        <a class="footer-link" href="./index.html#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-line" aria-hidden="true"></div>
+      <div class="footer-copy">© 2025 Kintsugi. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="/main/js/main.js"></script>
+</body>
+</html>

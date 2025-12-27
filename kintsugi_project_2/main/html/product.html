@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product — KINTSUGI</title>
+  <link rel="stylesheet" href="/main/css/style.css" />
+</head>
+<body data-page="product">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html" aria-label="Kintsugi Home">KINTSUGI</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link is-active" href="./products.html">Shop</a>
+        <a class="nav-link" href="./index.html#about">About</a>
+        <a class="nav-link" href="./index.html#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cart-link" href="./cart.html" aria-label="Cart">
+          <span class="cart-text">Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+
+        <div class="lang-pill" role="group" aria-label="Language">
+          <button class="lang-btn is-on" type="button" data-lang="EN" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="MN" aria-pressed="false">MN</button>
+        </div>
+
+        <button class="icon-btn" type="button" aria-label="Theme">
+          <span class="moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-page">
+    <div class="container product-wrap">
+      <a class="back-link" href="./products.html">← Back to Shop</a>
+
+      <section class="product-detail" aria-label="Product detail">
+        <div class="product-media">
+          <img class="product-img" src="./p-performance-tee.jpg" alt="Product image" data-product-img />
+        </div>
+
+        <div class="product-info">
+          <h1 class="product-name" data-product-name>Performance Tee</h1>
+          <div class="product-price" data-product-price>$68</div>
+
+          <div class="product-desc" data-product-desc>
+            Built to withstand the demands of your journey—designed to adapt and grow stronger through every challenge.
+          </div>
+
+          <div class="product-options">
+            <div class="opt">
+              <div class="opt-label">Size</div>
+              <div class="opt-row">
+                <button class="size-pill" type="button" data-pick-size="XS">XS</button>
+                <button class="size-pill" type="button" data-pick-size="S">S</button>
+                <button class="size-pill is-selected" type="button" data-pick-size="M">M</button>
+                <button class="size-pill" type="button" data-pick-size="L">L</button>
+                <button class="size-pill" type="button" data-pick-size="XL">XL</button>
+                <button class="size-pill" type="button" data-pick-size="XXL">XXL</button>
+              </div>
+            </div>
+
+            <div class="opt">
+              <div class="opt-label">Quantity</div>
+              <div class="qty">
+                <button class="qty-btn" type="button" data-qty-dec aria-label="Decrease quantity">−</button>
+                <div class="qty-val" data-qty-val>1</div>
+                <button class="qty-btn" type="button" data-qty-inc aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-solid btn-solid-dark btn-wide" type="button" data-add-to-cart>
+            Add to Cart
+          </button>
+
+          <div class="product-meta">
+            <div class="meta-row"><span class="meta-k">Category</span><span class="meta-v" data-product-category>Tops</span></div>
+            <div class="meta-row"><span class="meta-k">Durability</span><span class="meta-v">High</span></div>
+            <div class="meta-row"><span class="meta-k">Comfort</span><span class="meta-v">Premium</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section related" aria-label="Featured Collection">
+        <header class="section-head">
+          <h2 class="section-title">Featured Collection</h2>
+          <p class="section-subtitle">Precision-crafted performance wear</p>
+        </header>
+
+        <div class="grid products-grid" data-featured-grid></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">KINTSUGI</div>
+        <p class="footer-desc">
+          Strength through resilience.<br />
+          Performance wear that embraces imperfection.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Shop</div>
+        <a class="footer-link" href="./products.html">All</a>
+        <a class="footer-link" href="./products.html?category=Tops">Tops</a>
+        <a class="footer-link" href="./products.html?category=Bottoms">Bottoms</a>
+        <a class="footer-link" href="./products.html?category=Outerwear">Outerwear</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">About</div>
+        <a class="footer-link" href="./index.html#about">Our Story</a>
+        <a class="footer-link" href="./index.html#about">Philosophy</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Contact</div>
+        <a class="footer-link" href="./index.html#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-line" aria-hidden="true"></div>
+      <div class="footer-copy">© 2025 Kintsugi. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="/main/js/main.js"></script>
+</body>
+</html>
